@@ -1,6 +1,5 @@
 #include <stdbool.h>
-#include <aes_128.h>
-#include <aes_tables.c>
+#include "aes_128.h"
 
 void MessageToState(uint8_t state[4][4], uint8_t message[16])
 {
